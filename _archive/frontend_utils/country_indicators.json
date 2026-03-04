@@ -1,0 +1,501 @@
+{
+  "countries": [
+    {
+      "iso3": "ARE",
+      "name": "United Arab Emirates",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 45636487406.3989,
+        "gdp_current_usd": 552324846834.581,
+        "gdp_growth_annual_pct": 3.991807,
+        "gdp_per_capita_current_usd": 50273.506047,
+        "inflation_cpi_annual_pct": 1.663365,
+        "life_expectancy_years": 82.909,
+        "trade_balance_usd": 76550034036.7597,
+        "unemployment_total_pct": 2.16
+      }
+    },
+    {
+      "iso3": "ARG",
+      "name": "Argentina",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 11644393816.0627,
+        "gdp_current_usd": 638365455340.04,
+        "gdp_growth_annual_pct": -1.342931,
+        "gdp_per_capita_current_usd": 13969.78366,
+        "inflation_cpi_annual_pct": 219.883929,
+        "life_expectancy_years": 77.395,
+        "trade_balance_usd": 16404309064.8841,
+        "unemployment_total_pct": 7.15
+      }
+    },
+    {
+      "iso3": "AUS",
+      "name": "Australia",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 53393088476.4107,
+        "gdp_current_usd": 1757022451652.83,
+        "gdp_growth_annual_pct": 1.373408,
+        "gdp_per_capita_current_usd": 64603.985631,
+        "inflation_cpi_annual_pct": 3.161614,
+        "life_expectancy_years": 83.05122,
+        "trade_balance_usd": 36856480139.9311,
+        "unemployment_total_pct": 3.942
+      }
+    },
+    {
+      "iso3": "BEL",
+      "name": "Belgium",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": -41357732773.2876,
+        "gdp_current_usd": 671370081636.406,
+        "gdp_growth_annual_pct": 1.070454,
+        "gdp_per_capita_current_usd": 56614.56795,
+        "inflation_cpi_annual_pct": 3.143491,
+        "life_expectancy_years": 82.397561,
+        "trade_balance_usd": -2589162319.29687,
+        "unemployment_total_pct": 5.7
+      }
+    },
+    {
+      "iso3": "BRA",
+      "name": "Brazil",
+      "indicators": {
+        "access_to_electricity_pct": 99.8,
+        "fdi_net_inflows_usd": 74090786050.19,
+        "gdp_current_usd": 2185821648943.86,
+        "gdp_growth_annual_pct": 3.419315,
+        "gdp_per_capita_current_usd": 10310.548878,
+        "inflation_cpi_annual_pct": 4.367464,
+        "life_expectancy_years": 75.848,
+        "trade_balance_usd": 6396477894.64674,
+        "unemployment_total_pct": 6.801
+      }
+    },
+    {
+      "iso3": "CAN",
+      "name": "Canada",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 63052828220.4018,
+        "gdp_current_usd": 2243636826633.76,
+        "gdp_growth_annual_pct": 1.554795,
+        "gdp_per_capita_current_usd": 54340.347722,
+        "inflation_cpi_annual_pct": 2.381584,
+        "life_expectancy_years": 81.646585,
+        "trade_balance_usd": -5886692598.9113,
+        "unemployment_total_pct": 6.351
+      }
+    },
+    {
+      "iso3": "CHE",
+      "name": "Switzerland",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": -108395568633.839,
+        "gdp_current_usd": 936564198048.516,
+        "gdp_growth_annual_pct": 1.302333,
+        "gdp_per_capita_current_usd": 103998.186686,
+        "inflation_cpi_annual_pct": 1.06234,
+        "life_expectancy_years": 84.056098,
+        "trade_balance_usd": 95742532386.7116,
+        "unemployment_total_pct": 4.343
+      }
+    },
+    {
+      "iso3": "CHN",
+      "name": "China",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 18556141172.84,
+        "gdp_current_usd": 18743803170827.2,
+        "gdp_growth_annual_pct": 4.977357,
+        "gdp_per_capita_current_usd": 13303.148154,
+        "inflation_cpi_annual_pct": 0.218129,
+        "life_expectancy_years": 77.953,
+        "trade_balance_usd": 533713513222.872,
+        "unemployment_total_pct": 4.59
+      }
+    },
+    {
+      "iso3": "DEU",
+      "name": "Germany",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 47599143488.7827,
+        "gdp_current_usd": 4685592577804.69,
+        "gdp_growth_annual_pct": -0.495852,
+        "gdp_per_capita_current_usd": 56103.732318,
+        "inflation_cpi_annual_pct": 2.256498,
+        "life_expectancy_years": 80.541463,
+        "trade_balance_usd": 176993019010.937,
+        "unemployment_total_pct": 3.4
+      }
+    },
+    {
+      "iso3": "ESP",
+      "name": "Spain",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 42778827261.0579,
+        "gdp_current_usd": 1725671652742.19,
+        "gdp_growth_annual_pct": 3.455254,
+        "gdp_per_capita_current_usd": 35326.768307,
+        "inflation_cpi_annual_pct": 2.774178,
+        "life_expectancy_years": 83.882927,
+        "trade_balance_usd": 71813779340.625,
+        "unemployment_total_pct": 11.4
+      }
+    },
+    {
+      "iso3": "FRA",
+      "name": "France",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 52052548617.7634,
+        "gdp_current_usd": 3160442622465.08,
+        "gdp_growth_annual_pct": 1.190468,
+        "gdp_per_capita_current_usd": 46103.084086,
+        "inflation_cpi_annual_pct": 1.999049,
+        "life_expectancy_years": 82.929268,
+        "trade_balance_usd": -10387713596.6406,
+        "unemployment_total_pct": 7.4
+      }
+    },
+    {
+      "iso3": "GBR",
+      "name": "United Kingdom",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": -12955141484.5037,
+        "gdp_current_usd": 3686033044482.13,
+        "gdp_growth_annual_pct": 1.126423,
+        "gdp_per_capita_current_usd": 53246.367615,
+        "inflation_cpi_annual_pct": 3.271573,
+        "life_expectancy_years": 81.238098,
+        "trade_balance_usd": -32136415413.3031,
+        "unemployment_total_pct": 4.361
+      }
+    },
+    {
+      "iso3": "IDN",
+      "name": "Indonesia",
+      "indicators": {
+        "access_to_electricity_pct": 99.4,
+        "fdi_net_inflows_usd": 24246911222.5792,
+        "gdp_current_usd": 1396300098190.97,
+        "gdp_growth_annual_pct": 5.030345,
+        "gdp_per_capita_current_usd": 4925.430488,
+        "inflation_cpi_annual_pct": 2.181513,
+        "life_expectancy_years": 71.146,
+        "trade_balance_usd": 25049322656.2154,
+        "unemployment_total_pct": 3.301
+      }
+    },
+    {
+      "iso3": "IND",
+      "name": "India",
+      "indicators": {
+        "access_to_electricity_pct": 99.5,
+        "fdi_net_inflows_usd": 27139853378.1402,
+        "gdp_current_usd": 3909891533858.08,
+        "gdp_growth_annual_pct": 6.494766,
+        "gdp_per_capita_current_usd": 2694.737809,
+        "inflation_cpi_annual_pct": 4.953036,
+        "life_expectancy_years": 72.003,
+        "trade_balance_usd": -90928492359.168,
+        "unemployment_total_pct": 4.173
+      }
+    },
+    {
+      "iso3": "IRL",
+      "name": "Ireland",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 4818899599.81408,
+        "gdp_current_usd": 609157459747.205,
+        "gdp_growth_annual_pct": 2.599467,
+        "gdp_per_capita_current_usd": 112894.953241,
+        "inflation_cpi_annual_pct": 2.11345,
+        "life_expectancy_years": 82.860976,
+        "trade_balance_usd": 254623727466.719,
+        "unemployment_total_pct": 4.3
+      }
+    },
+    {
+      "iso3": "ITA",
+      "name": "Italy",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 26903748175.4513,
+        "gdp_current_usd": 2380825077243.59,
+        "gdp_growth_annual_pct": 0.692677,
+        "gdp_per_capita_current_usd": 40385.341396,
+        "inflation_cpi_annual_pct": 0.982373,
+        "life_expectancy_years": 83.7,
+        "trade_balance_usd": 52052326170.4687,
+        "unemployment_total_pct": 6.5
+      }
+    },
+    {
+      "iso3": "JPN",
+      "name": "Japan",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 16160318365.9944,
+        "gdp_current_usd": 4027597523550.58,
+        "gdp_growth_annual_pct": 0.104309,
+        "gdp_per_capita_current_usd": 32487.077805,
+        "inflation_cpi_annual_pct": 2.738537,
+        "life_expectancy_years": 84.04122,
+        "trade_balance_usd": -34997884630.7618,
+        "unemployment_total_pct": 2.5
+      }
+    },
+    {
+      "iso3": "KOR",
+      "name": "Korea, Rep.",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 15225800000.0,
+        "gdp_current_usd": 1875388209406.8,
+        "gdp_growth_annual_pct": 2.003611,
+        "gdp_per_capita_current_usd": 36238.639908,
+        "inflation_cpi_annual_pct": 2.321743,
+        "life_expectancy_years": 83.429268,
+        "trade_balance_usd": 76402970569.3591,
+        "unemployment_total_pct": 2.784
+      }
+    },
+    {
+      "iso3": "MEX",
+      "name": "Mexico",
+      "indicators": {
+        "access_to_electricity_pct": 99.7,
+        "fdi_net_inflows_usd": 45467026968.0,
+        "gdp_current_usd": 1856365616165.94,
+        "gdp_growth_annual_pct": 1.427428,
+        "gdp_per_capita_current_usd": 14185.781225,
+        "inflation_cpi_annual_pct": 4.722256,
+        "life_expectancy_years": 75.069,
+        "trade_balance_usd": -21945403892.2345,
+        "unemployment_total_pct": 2.678
+      }
+    },
+    {
+      "iso3": "NGA",
+      "name": "Nigeria",
+      "indicators": {
+        "access_to_electricity_pct": 61.2,
+        "fdi_net_inflows_usd": 1080310701.18297,
+        "gdp_current_usd": 252261880141.151,
+        "gdp_growth_annual_pct": 4.062364,
+        "gdp_per_capita_current_usd": 1084.160418,
+        "inflation_cpi_annual_pct": 33.242097,
+        "life_expectancy_years": 54.462,
+        "trade_balance_usd": null,
+        "unemployment_total_pct": 3.045
+      }
+    },
+    {
+      "iso3": "NLD",
+      "name": "Netherlands",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": -17058018836.8683,
+        "gdp_current_usd": 1214927698572.66,
+        "gdp_growth_annual_pct": 1.081006,
+        "gdp_per_capita_current_usd": 67520.421896,
+        "inflation_cpi_annual_pct": 3.347543,
+        "life_expectancy_years": 81.914634,
+        "trade_balance_usd": 134007361075.0,
+        "unemployment_total_pct": 3.7
+      }
+    },
+    {
+      "iso3": "NOR",
+      "name": "Norway",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 12044176872.556,
+        "gdp_current_usd": 483592648313.301,
+        "gdp_growth_annual_pct": 2.097231,
+        "gdp_per_capita_current_usd": 86785.433449,
+        "inflation_cpi_annual_pct": 3.145301,
+        "life_expectancy_years": 83.112195,
+        "trade_balance_usd": 65864877859.6357,
+        "unemployment_total_pct": 4.0
+      }
+    },
+    {
+      "iso3": "POL",
+      "name": "Poland",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 20606000000.0,
+        "gdp_current_usd": 917767106146.761,
+        "gdp_growth_annual_pct": 3.028416,
+        "gdp_per_capita_current_usd": 25103.565661,
+        "inflation_cpi_annual_pct": 3.78426,
+        "life_expectancy_years": 78.507317,
+        "trade_balance_usd": 36712372355.8321,
+        "unemployment_total_pct": 2.807
+      }
+    },
+    {
+      "iso3": "RUS",
+      "name": "Russian Federation",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": -9350250000.0,
+        "gdp_current_usd": 2173835806671.66,
+        "gdp_growth_annual_pct": 4.344375,
+        "gdp_per_capita_current_usd": 14889.018555,
+        "inflation_cpi_annual_pct": 8.434864,
+        "life_expectancy_years": 73.254634,
+        "trade_balance_usd": 94019176890.4691,
+        "unemployment_total_pct": 2.43
+      }
+    },
+    {
+      "iso3": "SAU",
+      "name": "Saudi Arabia",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 21337562069.6656,
+        "gdp_current_usd": 1239804533333.33,
+        "gdp_growth_annual_pct": 1.996502,
+        "gdp_per_capita_current_usd": 35121.662869,
+        "inflation_cpi_annual_pct": 1.687921,
+        "life_expectancy_years": 78.732,
+        "trade_balance_usd": 43885600000.0,
+        "unemployment_total_pct": 3.518
+      }
+    },
+    {
+      "iso3": "SWE",
+      "name": "Sweden",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 27034877940.548,
+        "gdp_current_usd": 603715224265.798,
+        "gdp_growth_annual_pct": 0.820072,
+        "gdp_per_capita_current_usd": 57117.487744,
+        "inflation_cpi_annual_pct": 2.835817,
+        "life_expectancy_years": 83.309756,
+        "trade_balance_usd": 16518073940.4034,
+        "unemployment_total_pct": 8.4
+      }
+    },
+    {
+      "iso3": "THA",
+      "name": "Thailand",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 14302158846.415,
+        "gdp_current_usd": 526517658841.684,
+        "gdp_growth_annual_pct": 2.541821,
+        "gdp_per_capita_current_usd": 7346.620221,
+        "inflation_cpi_annual_pct": 1.365805,
+        "life_expectancy_years": 76.412,
+        "trade_balance_usd": 17650738217.2907,
+        "unemployment_total_pct": 0.781
+      }
+    },
+    {
+      "iso3": "TUR",
+      "name": "Turkiye",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 11698000000.0,
+        "gdp_current_usd": 1359123768774.12,
+        "gdp_growth_annual_pct": 3.327623,
+        "gdp_per_capita_current_usd": 15892.715729,
+        "inflation_cpi_annual_pct": 58.506451,
+        "life_expectancy_years": 77.156,
+        "trade_balance_usd": 7307197101.15214,
+        "unemployment_total_pct": 8.8
+      }
+    },
+    {
+      "iso3": "USA",
+      "name": "United States",
+      "indicators": {
+        "access_to_electricity_pct": 100.0,
+        "fdi_net_inflows_usd": 297058000000.0,
+        "gdp_current_usd": 28750956130731.2,
+        "gdp_growth_annual_pct": 2.793001,
+        "gdp_per_capita_current_usd": 84534.040784,
+        "inflation_cpi_annual_pct": 2.949525,
+        "life_expectancy_years": 78.385366,
+        "trade_balance_usd": -909600000000.0,
+        "unemployment_total_pct": 4.022
+      }
+    },
+    {
+      "iso3": "ZAF",
+      "name": "South Africa",
+      "indicators": {
+        "access_to_electricity_pct": 87.7,
+        "fdi_net_inflows_usd": 2330218039.32031,
+        "gdp_current_usd": 401144998373.585,
+        "gdp_growth_annual_pct": 0.534844,
+        "gdp_per_capita_current_usd": 6267.186814,
+        "inflation_cpi_annual_pct": 4.361152,
+        "life_expectancy_years": 66.139,
+        "trade_balance_usd": 7770353743.30188,
+        "unemployment_total_pct": 32.279
+      }
+    }
+  ],
+  "indicator_meta": {
+    "gdp_current_usd": {
+      "label": "GDP (current USD)",
+      "short": "GDP",
+      "unit": "USD"
+    },
+    "gdp_per_capita_current_usd": {
+      "label": "GDP per Capita (current USD)",
+      "short": "GDP/cap",
+      "unit": "USD"
+    },
+    "gdp_growth_annual_pct": {
+      "label": "GDP Growth (annual %)",
+      "short": "GDP growth",
+      "unit": "%"
+    },
+    "inflation_cpi_annual_pct": {
+      "label": "Inflation, CPI (annual %)",
+      "short": "Inflation",
+      "unit": "%"
+    },
+    "unemployment_total_pct": {
+      "label": "Unemployment, total (% of labor force)",
+      "short": "Unemployment",
+      "unit": "%"
+    },
+    "life_expectancy_years": {
+      "label": "Life Expectancy at Birth (years)",
+      "short": "Life exp.",
+      "unit": "years"
+    },
+    "access_to_electricity_pct": {
+      "label": "Access to Electricity (% of population)",
+      "short": "Electricity access",
+      "unit": "%"
+    },
+    "trade_balance_usd": {
+      "label": "Trade Balance (current USD)",
+      "short": "Trade balance",
+      "unit": "USD"
+    },
+    "fdi_net_inflows_usd": {
+      "label": "FDI, net inflows (BoP, current USD)",
+      "short": "FDI inflows",
+      "unit": "USD"
+    }
+  }
+}
